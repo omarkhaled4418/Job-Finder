@@ -101,7 +101,3 @@ npm run preview
 - Always configure production API keys as environment variables / GitHub repository secrets.
 
 ---
-
-## 📄 License
-
-MIT License.
